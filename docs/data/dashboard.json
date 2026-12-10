@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 23:01:28",
+  "generated_at": "2026-12-10 01:00:57",
   "today_picks": {
     "ETF": [
       {
@@ -1046,264 +1046,16 @@
       "t5_pnl": null,
       "created_at": "2026-12-07 21:16:38",
       "sn_name": "南亞"
-    },
-    {
-      "id": 8710,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 1,
-      "stock_id": "3105",
-      "stock_name": "穩懋半導體",
-      "kline_score": 65,
-      "verdict": "📊 偏多觀察",
-      "close_price": 584.0,
-      "rsi": 57.51565762004175,
-      "kd_k": 85.36248477768824,
-      "vol_ratio": 1.1170306010711193,
-      "strategy_used": "breakout",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"均線\", \"text\": \"短期多頭排列（MA5>10>20），趨勢偏多\"}, {\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=57.5，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：612.00（+4.8%）／支撐：351.00（-39.9%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 10845張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 14171張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "穩懋半導體"
-    },
-    {
-      "id": 8711,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 2,
-      "stock_id": "2330",
-      "stock_name": "台積電",
-      "kline_score": 57,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 2260.0,
-      "rsi": 52.94117647058823,
-      "kd_k": 78.98188475521681,
-      "vol_ratio": 0.6188651418858202,
-      "strategy_used": "pullback",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=52.9，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"RSI背離\", \"text\": \"RSI底背離：價格創新低（2000.00）但RSI走高，潛在止跌訊號\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「空頭吞噬」▷ 有效性中｜整理區出現，觀察方向選擇\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：2395.00（+6.0%）／支撐：1970.00（-12.8%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 1183張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 327張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "台積電"
-    },
-    {
-      "id": 8712,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 3,
-      "stock_id": "2454",
-      "stock_name": "聯發科",
-      "kline_score": 57,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 3850.0,
-      "rsi": 50.96322241681262,
-      "kd_k": 57.43787400559924,
-      "vol_ratio": 0.8414537202436834,
-      "strategy_used": "pullback",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"均線\", \"text\": \"短期多頭排列（MA5>10>20），趨勢偏多\"}, {\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=51.0，處於偏多健康區間\"}, {\"type\": \"bear\", \"cat\": \"KD\", \"text\": \"KD死叉（K=57.4），短線壓力\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「空頭吞噬」△ 有效性低｜出現在低檔，空頭型態低檔效果差\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4300.00（+11.7%）／支撐：3350.00（-13.0%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 808張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 1323張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "聯發科"
-    },
-    {
-      "id": 8713,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 4,
-      "stock_id": "2383",
-      "stock_name": "台光電",
-      "kline_score": 53,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 4470.0,
-      "rsi": 60.94003241491085,
-      "kd_k": 84.12296188033095,
-      "vol_ratio": 1.1867363089690837,
-      "strategy_used": "breakout",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"均線\", \"text\": \"短期多頭排列（MA5>10>20），趨勢偏多\"}, {\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=60.9，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4815.00（+7.7%）／支撐：2560.00（-42.7%）\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"外資近5日賣超 3078張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 3778張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "台光電"
-    },
-    {
-      "id": 8714,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 5,
-      "stock_id": "3189",
-      "stock_name": "景碩",
-      "kline_score": 53,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 577.0,
-      "rsi": 47.5,
-      "kd_k": 72.97420453183025,
-      "vol_ratio": 0.9842194282942271,
-      "strategy_used": "pullback",
-      "top_signals": "[{\"type\": \"bear\", \"cat\": \"均線\", \"text\": \"跌破MA20（586.17），注意下方支撐\"}, {\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.5，偏弱，觀望\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「空頭吞噬」△ 有效性低｜出現在低檔，空頭型態低檔效果差\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：752.00（+30.3%）／支撐：423.00（-26.7%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 1997張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 2762張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "景碩科技"
-    },
-    {
-      "id": 8715,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 6,
-      "stock_id": "1303",
-      "stock_name": "南亞",
-      "kline_score": 52,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 263.0,
-      "rsi": 47.55555555555556,
-      "kd_k": 70.13449898599254,
-      "vol_ratio": 0.8126070789145199,
-      "strategy_used": "pullback",
-      "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.6，偏弱，觀望\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD黃金交叉Signal，買入訊號\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「烏雲罩頂」▷ 有效性中｜整理區出現，觀察方向選擇\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：325.50（+23.8%）／支撐：196.00（-25.5%）\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"外資近5日賣超 2852張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 5362張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "南亞"
-    },
-    {
-      "id": 8716,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 7,
-      "stock_id": "3017",
-      "stock_name": "奇鋐",
-      "kline_score": 50,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 2855.0,
-      "rsi": 52.25933202357564,
-      "kd_k": 79.63121753655086,
-      "vol_ratio": 0.6983651051891403,
-      "strategy_used": "breakout",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"均線\", \"text\": \"短期多頭排列（MA5>10>20），趨勢偏多\"}, {\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=52.3，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「空頭吞噬」▷ 有效性中｜整理區出現，觀察方向選擇\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：3080.00（+7.9%）／支撐：2005.00（-29.8%）\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"外資近5日賣超 1006張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 1135張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "奇鋐科技"
-    },
-    {
-      "id": 8717,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 8,
-      "stock_id": "3711",
-      "stock_name": "日月光投控",
-      "kline_score": 49,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 579.0,
-      "rsi": 53.74677002583979,
-      "kd_k": 76.50760973319595,
-      "vol_ratio": 0.9450956870865187,
-      "strategy_used": "balanced",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=53.7，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「烏雲罩頂」▷ 有效性中｜整理區出現，觀察方向選擇\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：630.00（+8.8%）／支撐：451.00（-22.1%）\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"外資近5日賣超 7168張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 18339張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "日月光投資控股"
-    },
-    {
-      "id": 8718,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 9,
-      "stock_id": "3037",
-      "stock_name": "欣興",
-      "kline_score": 49,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 788.0,
-      "rsi": 56.259659969088105,
-      "kd_k": 81.73746513634941,
-      "vol_ratio": 1.2076986406667605,
-      "strategy_used": "balanced",
-      "top_signals": "[{\"type\": \"bull\", \"cat\": \"RSI\", \"text\": \"RSI=56.3，處於偏多健康區間\"}, {\"type\": \"bull\", \"cat\": \"MACD\", \"text\": \"MACD柱狀放大，多方動能增強\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「長黑K」△ 有效性低｜出現在低檔，空頭型態低檔效果差\"}, {\"type\": \"bear\", \"cat\": \"K線型態\", \"text\": \"「烏雲罩頂」△ 有效性低｜出現在低檔，空頭型態低檔效果差\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：894.00（+13.5%）／支撐：484.50（-38.5%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 3669張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 1502張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "欣興"
-    },
-    {
-      "id": 8719,
-      "date": "2026-12-04",
-      "category": "ETF",
-      "rank": 10,
-      "stock_id": "3443",
-      "stock_name": "創意電子",
-      "kline_score": 48,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 6730.0,
-      "rsi": 41.44295302013423,
-      "kd_k": 70.48312611332577,
-      "vol_ratio": 1.3485832218141742,
-      "strategy_used": "balanced",
-      "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=41.4，偏弱，觀望\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：8645.00（+28.5%）／支撐：4855.00（-27.9%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 60張\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"投信近5日買超 776張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-04 16:41:12",
-      "sn_name": "創意"
     }
   ],
   "win_stats": {
     "t3_30d": [
       {
-        "stock_id": "2368",
-        "stock_name": "金像電",
-        "total_cnt": 3,
-        "win_cnt": 3,
-        "avg_pnl": 15.07,
-        "win_rate": 100.0
-      },
-      {
-        "stock_id": "2059",
-        "stock_name": "川湖科技",
-        "total_cnt": 2,
-        "win_cnt": 2,
-        "avg_pnl": 14.4,
+        "stock_id": "CHTR",
+        "stock_name": "Charter Communications, Inc.",
+        "total_cnt": 15,
+        "win_cnt": 15,
+        "avg_pnl": 13.89,
         "win_rate": 100.0
       },
       {
@@ -1312,14 +1064,6 @@
         "total_cnt": 2,
         "win_cnt": 2,
         "avg_pnl": 12.86,
-        "win_rate": 100.0
-      },
-      {
-        "stock_id": "CHTR",
-        "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 15,
-        "win_cnt": 15,
-        "avg_pnl": 12.44,
         "win_rate": 100.0
       },
       {
@@ -1343,15 +1087,15 @@
         "stock_name": "Applovin Corporation",
         "total_cnt": 15,
         "win_cnt": 14,
-        "avg_pnl": 11.22,
+        "avg_pnl": 11.13,
         "win_rate": 93.3
       },
       {
-        "stock_id": "8046",
-        "stock_name": "南亞電路板",
+        "stock_id": "6223",
+        "stock_name": "旺矽",
         "total_cnt": 4,
         "win_cnt": 3,
-        "avg_pnl": -1.27,
+        "avg_pnl": 6.0,
         "win_rate": 75.0
       },
       {
@@ -1359,7 +1103,15 @@
         "stock_name": "Becton, Dickinson and Company",
         "total_cnt": 15,
         "win_cnt": 11,
-        "avg_pnl": 1.19,
+        "avg_pnl": 1.32,
+        "win_rate": 73.3
+      },
+      {
+        "stock_id": "SO",
+        "stock_name": "南方電力",
+        "total_cnt": 15,
+        "win_cnt": 11,
+        "avg_pnl": 1.04,
         "win_rate": 73.3
       },
       {
@@ -1367,23 +1119,23 @@
         "stock_name": "貿聯-KY",
         "total_cnt": 7,
         "win_cnt": 5,
-        "avg_pnl": 6.43,
+        "avg_pnl": 5.75,
         "win_rate": 71.4
       },
       {
-        "stock_id": "6223",
-        "stock_name": "旺矽",
+        "stock_id": "2368",
+        "stock_name": "金像電",
         "total_cnt": 3,
         "win_cnt": 2,
-        "avg_pnl": 2.85,
+        "avg_pnl": 11.85,
         "win_rate": 66.7
       },
       {
-        "stock_id": "SO",
-        "stock_name": "南方電力",
-        "total_cnt": 15,
-        "win_cnt": 10,
-        "avg_pnl": 0.77,
+        "stock_id": "2454",
+        "stock_name": "聯發科",
+        "total_cnt": 6,
+        "win_cnt": 4,
+        "avg_pnl": 2.74,
         "win_rate": 66.7
       },
       {
@@ -1391,24 +1143,24 @@
         "stock_name": "可口可樂",
         "total_cnt": 15,
         "win_cnt": 10,
-        "avg_pnl": 0.76,
+        "avg_pnl": 0.68,
         "win_rate": 66.7
       },
       {
-        "stock_id": "2454",
-        "stock_name": "聯發科",
-        "total_cnt": 5,
-        "win_cnt": 3,
-        "avg_pnl": 0.83,
-        "win_rate": 60.0
+        "stock_id": "8046",
+        "stock_name": "南亞電路板",
+        "total_cnt": 3,
+        "win_cnt": 2,
+        "avg_pnl": -3.09,
+        "win_rate": 66.7
       },
       {
         "stock_id": "DUK",
         "stock_name": "杜克能源",
         "total_cnt": 15,
-        "win_cnt": 8,
-        "avg_pnl": 0.14,
-        "win_rate": 53.3
+        "win_cnt": 9,
+        "avg_pnl": 0.37,
+        "win_rate": 60.0
       },
       {
         "stock_id": "2345",
@@ -1427,19 +1179,19 @@
         "win_rate": 50.0
       },
       {
+        "stock_id": "2383",
+        "stock_name": "台光電",
+        "total_cnt": 6,
+        "win_cnt": 3,
+        "avg_pnl": 0.29,
+        "win_rate": 50.0
+      },
+      {
         "stock_id": "4958",
         "stock_name": "臻鼎科技控股",
         "total_cnt": 2,
         "win_cnt": 1,
         "avg_pnl": -3.63,
-        "win_rate": 50.0
-      },
-      {
-        "stock_id": "3231",
-        "stock_name": "緯創資通",
-        "total_cnt": 2,
-        "win_cnt": 1,
-        "avg_pnl": -3.72,
         "win_rate": 50.0
       },
       {
@@ -1459,44 +1211,36 @@
         "win_rate": 50.0
       },
       {
-        "stock_id": "2330",
-        "stock_name": "台積電",
-        "total_cnt": 9,
-        "win_cnt": 4,
-        "avg_pnl": -1.35,
-        "win_rate": 44.4
+        "stock_id": "3017",
+        "stock_name": "奇鋐科技",
+        "total_cnt": 7,
+        "win_cnt": 3,
+        "avg_pnl": -1.99,
+        "win_rate": 42.9
+      },
+      {
+        "stock_id": "WELL",
+        "stock_name": "Welltower Inc.",
+        "total_cnt": 15,
+        "win_cnt": 6,
+        "avg_pnl": 0.04,
+        "win_rate": 40.0
       },
       {
         "stock_id": "MDLZ",
         "stock_name": "億滋國際",
         "total_cnt": 15,
         "win_cnt": 6,
-        "avg_pnl": -0.07,
+        "avg_pnl": -0.08,
         "win_rate": 40.0
       },
       {
-        "stock_id": "EVRG",
-        "stock_name": "Evergy, Inc.",
-        "total_cnt": 15,
-        "win_cnt": 6,
-        "avg_pnl": -0.09,
-        "win_rate": 40.0
-      },
-      {
-        "stock_id": "2383",
-        "stock_name": "台光電",
-        "total_cnt": 5,
-        "win_cnt": 2,
-        "avg_pnl": -2.33,
-        "win_rate": 40.0
-      },
-      {
-        "stock_id": "6531",
-        "stock_name": "愛普科技",
-        "total_cnt": 5,
-        "win_cnt": 2,
-        "avg_pnl": -5.04,
-        "win_rate": 40.0
+        "stock_id": "2330",
+        "stock_name": "台積電",
+        "total_cnt": 8,
+        "win_cnt": 3,
+        "avg_pnl": -2.11,
+        "win_rate": 37.5
       },
       {
         "stock_id": "3653",
@@ -1507,39 +1251,47 @@
         "win_rate": 33.3
       },
       {
-        "stock_id": "WELL",
-        "stock_name": "Welltower Inc.",
+        "stock_id": "EVRG",
+        "stock_name": "Evergy, Inc.",
         "total_cnt": 15,
         "win_cnt": 5,
-        "avg_pnl": -0.22,
+        "avg_pnl": -0.17,
         "win_rate": 33.3
       },
       {
-        "stock_id": "3017",
-        "stock_name": "奇鋐科技",
-        "total_cnt": 6,
+        "stock_id": "3711",
+        "stock_name": "日月光投資控股",
+        "total_cnt": 7,
         "win_cnt": 2,
-        "avg_pnl": -2.95,
-        "win_rate": 33.3
+        "avg_pnl": -2.55,
+        "win_rate": 28.6
+      },
+      {
+        "stock_id": "6531",
+        "stock_name": "愛普科技",
+        "total_cnt": 4,
+        "win_cnt": 1,
+        "avg_pnl": -6.64,
+        "win_rate": 25.0
       },
       {
         "stock_id": "3443",
         "stock_name": "創意",
-        "total_cnt": 6,
-        "win_cnt": 2,
-        "avg_pnl": -7.05,
-        "win_rate": 33.3
+        "total_cnt": 5,
+        "win_cnt": 1,
+        "avg_pnl": -11.91,
+        "win_rate": 20.0
+      },
+      {
+        "stock_id": "ED",
+        "stock_name": "統一愛迪生",
+        "total_cnt": 15,
+        "win_cnt": 0,
+        "avg_pnl": -1.65,
+        "win_rate": 0.0
       }
     ],
     "t5_30d": [
-      {
-        "stock_id": "2368",
-        "stock_name": "金像電",
-        "total_cnt": 3,
-        "win_cnt": 3,
-        "avg_pnl": 20.1,
-        "win_rate": 100.0
-      },
       {
         "stock_id": "2308",
         "stock_name": "台達電子工業",
@@ -1551,9 +1303,9 @@
       {
         "stock_id": "CHTR",
         "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 15,
-        "win_cnt": 15,
-        "avg_pnl": 14.73,
+        "total_cnt": 14,
+        "win_cnt": 14,
+        "avg_pnl": 15.04,
         "win_rate": 100.0
       },
       {
@@ -1567,10 +1319,10 @@
       {
         "stock_id": "APP",
         "stock_name": "Applovin Corporation",
-        "total_cnt": 15,
-        "win_cnt": 14,
-        "avg_pnl": 10.68,
-        "win_rate": 93.3
+        "total_cnt": 14,
+        "win_cnt": 13,
+        "avg_pnl": 10.26,
+        "win_rate": 92.9
       },
       {
         "stock_id": "2345",
@@ -1583,65 +1335,81 @@
       {
         "stock_id": "2454",
         "stock_name": "聯發科",
-        "total_cnt": 5,
-        "win_cnt": 4,
-        "avg_pnl": 3.15,
-        "win_rate": 80.0
+        "total_cnt": 6,
+        "win_cnt": 5,
+        "avg_pnl": 3.93,
+        "win_rate": 83.3
       },
       {
         "stock_id": "SO",
         "stock_name": "南方電力",
-        "total_cnt": 15,
-        "win_cnt": 12,
+        "total_cnt": 14,
+        "win_cnt": 11,
         "avg_pnl": 1.42,
-        "win_rate": 80.0
+        "win_rate": 78.6
       },
       {
         "stock_id": "BDX",
         "stock_name": "Becton, Dickinson and Company",
-        "total_cnt": 15,
-        "win_cnt": 12,
+        "total_cnt": 14,
+        "win_cnt": 11,
         "avg_pnl": 1.37,
-        "win_rate": 80.0
+        "win_rate": 78.6
+      },
+      {
+        "stock_id": "6223",
+        "stock_name": "旺矽",
+        "total_cnt": 4,
+        "win_cnt": 3,
+        "avg_pnl": 10.87,
+        "win_rate": 75.0
       },
       {
         "stock_id": "DUK",
         "stock_name": "杜克能源",
-        "total_cnt": 15,
-        "win_cnt": 11,
-        "avg_pnl": 0.6,
-        "win_rate": 73.3
+        "total_cnt": 14,
+        "win_cnt": 10,
+        "avg_pnl": 0.62,
+        "win_rate": 71.4
+      },
+      {
+        "stock_id": "2368",
+        "stock_name": "金像電",
+        "total_cnt": 3,
+        "win_cnt": 2,
+        "avg_pnl": 17.63,
+        "win_rate": 66.7
+      },
+      {
+        "stock_id": "8046",
+        "stock_name": "南亞電路板",
+        "total_cnt": 3,
+        "win_cnt": 2,
+        "avg_pnl": 3.71,
+        "win_rate": 66.7
       },
       {
         "stock_id": "3665",
         "stock_name": "貿聯-KY",
         "total_cnt": 7,
-        "win_cnt": 5,
-        "avg_pnl": 7.66,
-        "win_rate": 71.4
-      },
-      {
-        "stock_id": "6223",
-        "stock_name": "旺矽",
-        "total_cnt": 3,
-        "win_cnt": 2,
-        "avg_pnl": 6.84,
-        "win_rate": 66.7
+        "win_cnt": 4,
+        "avg_pnl": 7.15,
+        "win_rate": 57.1
       },
       {
         "stock_id": "KO",
         "stock_name": "可口可樂",
-        "total_cnt": 15,
-        "win_cnt": 9,
-        "avg_pnl": 0.67,
-        "win_rate": 60.0
+        "total_cnt": 14,
+        "win_cnt": 8,
+        "avg_pnl": 0.44,
+        "win_rate": 57.1
       },
       {
-        "stock_id": "2059",
-        "stock_name": "川湖科技",
-        "total_cnt": 2,
-        "win_cnt": 1,
-        "avg_pnl": 11.9,
+        "stock_id": "2383",
+        "stock_name": "台光電",
+        "total_cnt": 6,
+        "win_cnt": 3,
+        "avg_pnl": 6.3,
         "win_rate": 50.0
       },
       {
@@ -1661,11 +1429,11 @@
         "win_rate": 50.0
       },
       {
-        "stock_id": "8046",
-        "stock_name": "南亞電路板",
-        "total_cnt": 4,
-        "win_cnt": 2,
-        "avg_pnl": 1.36,
+        "stock_id": "WELL",
+        "stock_name": "Welltower Inc.",
+        "total_cnt": 14,
+        "win_cnt": 7,
+        "avg_pnl": 0.52,
         "win_rate": 50.0
       },
       {
@@ -1674,6 +1442,14 @@
         "total_cnt": 2,
         "win_cnt": 1,
         "avg_pnl": -0.3,
+        "win_rate": 50.0
+      },
+      {
+        "stock_id": "2330",
+        "stock_name": "台積電",
+        "total_cnt": 8,
+        "win_cnt": 4,
+        "avg_pnl": -0.82,
         "win_rate": 50.0
       },
       {
@@ -1693,44 +1469,36 @@
         "win_rate": 50.0
       },
       {
-        "stock_id": "WELL",
-        "stock_name": "Welltower Inc.",
-        "total_cnt": 15,
-        "win_cnt": 7,
-        "avg_pnl": 0.46,
-        "win_rate": 46.7
-      },
-      {
         "stock_id": "EVRG",
         "stock_name": "Evergy, Inc.",
-        "total_cnt": 15,
-        "win_cnt": 7,
-        "avg_pnl": 0.05,
-        "win_rate": 46.7
+        "total_cnt": 14,
+        "win_cnt": 6,
+        "avg_pnl": -0.03,
+        "win_rate": 42.9
       },
       {
-        "stock_id": "2330",
-        "stock_name": "台積電",
-        "total_cnt": 9,
-        "win_cnt": 4,
-        "avg_pnl": -0.83,
-        "win_rate": 44.4
+        "stock_id": "3711",
+        "stock_name": "日月光投資控股",
+        "total_cnt": 7,
+        "win_cnt": 3,
+        "avg_pnl": -2.68,
+        "win_rate": 42.9
       },
       {
-        "stock_id": "2383",
-        "stock_name": "台光電",
-        "total_cnt": 5,
-        "win_cnt": 2,
-        "avg_pnl": 2.46,
-        "win_rate": 40.0
+        "stock_id": "3017",
+        "stock_name": "奇鋐科技",
+        "total_cnt": 7,
+        "win_cnt": 3,
+        "avg_pnl": -4.53,
+        "win_rate": 42.9
       },
       {
         "stock_id": "MDLZ",
         "stock_name": "億滋國際",
-        "total_cnt": 15,
-        "win_cnt": 6,
-        "avg_pnl": -0.09,
-        "win_rate": 40.0
+        "total_cnt": 14,
+        "win_cnt": 5,
+        "avg_pnl": -0.18,
+        "win_rate": 35.7
       },
       {
         "stock_id": "3653",
@@ -1741,36 +1509,28 @@
         "win_rate": 33.3
       },
       {
-        "stock_id": "3711",
-        "stock_name": "日月光投資控股",
-        "total_cnt": 6,
-        "win_cnt": 2,
-        "avg_pnl": -5.64,
-        "win_rate": 33.3
-      },
-      {
-        "stock_id": "3017",
-        "stock_name": "奇鋐科技",
-        "total_cnt": 6,
-        "win_cnt": 2,
-        "avg_pnl": -6.77,
-        "win_rate": 33.3
-      },
-      {
         "stock_id": "6531",
         "stock_name": "愛普科技",
-        "total_cnt": 5,
+        "total_cnt": 4,
         "win_cnt": 1,
-        "avg_pnl": -11.02,
-        "win_rate": 20.0
+        "avg_pnl": -12.92,
+        "win_rate": 25.0
       },
       {
-        "stock_id": "3443",
-        "stock_name": "創意",
-        "total_cnt": 6,
+        "stock_id": "ED",
+        "stock_name": "統一愛迪生",
+        "total_cnt": 14,
         "win_cnt": 1,
-        "avg_pnl": -15.21,
-        "win_rate": 16.7
+        "avg_pnl": -1.4,
+        "win_rate": 7.1
+      },
+      {
+        "stock_id": "6446",
+        "stock_name": "藥華醫藥",
+        "total_cnt": 2,
+        "win_cnt": 0,
+        "avg_pnl": -16.9,
+        "win_rate": 0.0
       }
     ],
     "t3_90d": [
@@ -1809,9 +1569,9 @@
       {
         "stock_id": "CHTR",
         "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 16,
-        "win_cnt": 16,
-        "avg_pnl": 12.18,
+        "total_cnt": 17,
+        "win_cnt": 17,
+        "avg_pnl": 13.06,
         "win_rate": 100.0
       },
       {
@@ -1868,6 +1628,14 @@
         "total_cnt": 4,
         "win_cnt": 4,
         "avg_pnl": 7.82,
+        "win_rate": 100.0
+      },
+      {
+        "stock_id": "AMD",
+        "stock_name": "超微半導體",
+        "total_cnt": 2,
+        "win_cnt": 2,
+        "avg_pnl": 7.6,
         "win_rate": 100.0
       },
       {
@@ -2005,14 +1773,6 @@
         "win_cnt": 2,
         "avg_pnl": 4.21,
         "win_rate": 100.0
-      },
-      {
-        "stock_id": "ICE",
-        "stock_name": "洲際交易所",
-        "total_cnt": 2,
-        "win_cnt": 2,
-        "avg_pnl": 4.11,
-        "win_rate": 100.0
       }
     ],
     "t5_90d": [
@@ -2094,6 +1854,14 @@
         "total_cnt": 4,
         "win_cnt": 4,
         "avg_pnl": 11.12,
+        "win_rate": 100.0
+      },
+      {
+        "stock_id": "6505",
+        "stock_name": "台塑石化",
+        "total_cnt": 5,
+        "win_cnt": 5,
+        "avg_pnl": 9.38,
         "win_rate": 100.0
       },
       {
@@ -2247,14 +2015,6 @@
         "win_cnt": 2,
         "avg_pnl": 4.33,
         "win_rate": 100.0
-      },
-      {
-        "stock_id": "LMT",
-        "stock_name": "洛克希德馬丁",
-        "total_cnt": 2,
-        "win_cnt": 2,
-        "avg_pnl": 4.29,
-        "win_rate": 100.0
       }
     ],
     "t3_all": [
@@ -2331,19 +2091,19 @@
         "win_rate": 100.0
       },
       {
+        "stock_id": "CHTR",
+        "stock_name": "Charter Communications, Inc.",
+        "total_cnt": 18,
+        "win_cnt": 18,
+        "avg_pnl": 12.44,
+        "win_rate": 100.0
+      },
+      {
         "stock_id": "6005",
         "stock_name": "群益證",
         "total_cnt": 3,
         "win_cnt": 3,
         "avg_pnl": 11.71,
-        "win_rate": 100.0
-      },
-      {
-        "stock_id": "CHTR",
-        "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 17,
-        "win_cnt": 17,
-        "avg_pnl": 11.57,
         "win_rate": 100.0
       },
       {
