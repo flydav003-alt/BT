@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 01:06:21",
+  "generated_at": "2026-12-12 03:33:26",
   "today_picks": {
     "ETF": [
       {
@@ -1869,9 +1869,9 @@
       {
         "stock_id": "CHTR",
         "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 15,
-        "win_cnt": 15,
-        "avg_pnl": 18.92,
+        "total_cnt": 16,
+        "win_cnt": 16,
+        "avg_pnl": 20.22,
         "win_rate": 100.0
       },
       {
@@ -1901,10 +1901,10 @@
       {
         "stock_id": "APP",
         "stock_name": "Applovin Corporation",
-        "total_cnt": 15,
-        "win_cnt": 14,
-        "avg_pnl": 11.83,
-        "win_rate": 93.3
+        "total_cnt": 16,
+        "win_cnt": 15,
+        "avg_pnl": 12.71,
+        "win_rate": 93.8
       },
       {
         "stock_id": "2454",
@@ -1915,19 +1915,19 @@
         "win_rate": 80.0
       },
       {
-        "stock_id": "SO",
-        "stock_name": "南方電力",
-        "total_cnt": 15,
-        "win_cnt": 12,
-        "avg_pnl": 1.43,
-        "win_rate": 80.0
-      },
-      {
         "stock_id": "6223",
         "stock_name": "旺矽科技",
         "total_cnt": 4,
         "win_cnt": 3,
         "avg_pnl": 10.87,
+        "win_rate": 75.0
+      },
+      {
+        "stock_id": "SO",
+        "stock_name": "南方電力",
+        "total_cnt": 16,
+        "win_cnt": 12,
+        "avg_pnl": 1.29,
         "win_rate": 75.0
       },
       {
@@ -1949,18 +1949,18 @@
       {
         "stock_id": "BDX",
         "stock_name": "Becton, Dickinson and Company",
-        "total_cnt": 15,
+        "total_cnt": 16,
         "win_cnt": 10,
-        "avg_pnl": 0.9,
-        "win_rate": 66.7
+        "avg_pnl": 0.73,
+        "win_rate": 62.5
       },
       {
         "stock_id": "DUK",
         "stock_name": "杜克能源",
-        "total_cnt": 15,
+        "total_cnt": 16,
         "win_cnt": 10,
-        "avg_pnl": 0.52,
-        "win_rate": 66.7
+        "avg_pnl": 0.33,
+        "win_rate": 62.5
       },
       {
         "stock_id": "2330",
@@ -1989,18 +1989,10 @@
       {
         "stock_id": "WELL",
         "stock_name": "Welltower Inc.",
-        "total_cnt": 15,
-        "win_cnt": 8,
-        "avg_pnl": 0.81,
-        "win_rate": 53.3
-      },
-      {
-        "stock_id": "KO",
-        "stock_name": "可口可樂",
-        "total_cnt": 15,
-        "win_cnt": 8,
-        "avg_pnl": 0.18,
-        "win_rate": 53.3
+        "total_cnt": 16,
+        "win_cnt": 9,
+        "avg_pnl": 0.91,
+        "win_rate": 56.2
       },
       {
         "stock_id": "3653",
@@ -2040,6 +2032,14 @@
         "total_cnt": 2,
         "win_cnt": 1,
         "avg_pnl": 3.58,
+        "win_rate": 50.0
+      },
+      {
+        "stock_id": "KO",
+        "stock_name": "可口可樂",
+        "total_cnt": 16,
+        "win_cnt": 8,
+        "avg_pnl": 0.07,
         "win_rate": 50.0
       },
       {
@@ -2085,18 +2085,10 @@
       {
         "stock_id": "EVRG",
         "stock_name": "Evergy, Inc.",
-        "total_cnt": 15,
+        "total_cnt": 16,
         "win_cnt": 6,
-        "avg_pnl": -0.44,
-        "win_rate": 40.0
-      },
-      {
-        "stock_id": "MDLZ",
-        "stock_name": "億滋國際",
-        "total_cnt": 15,
-        "win_cnt": 5,
-        "avg_pnl": -0.34,
-        "win_rate": 33.3
+        "avg_pnl": -0.84,
+        "win_rate": 37.5
       },
       {
         "stock_id": "6531",
@@ -2105,6 +2097,14 @@
         "win_cnt": 1,
         "avg_pnl": -11.33,
         "win_rate": 33.3
+      },
+      {
+        "stock_id": "MDLZ",
+        "stock_name": "億滋國際",
+        "total_cnt": 16,
+        "win_cnt": 5,
+        "avg_pnl": -0.52,
+        "win_rate": 31.2
       }
     ],
     "t3_90d": [
@@ -2369,9 +2369,9 @@
       {
         "stock_id": "CHTR",
         "stock_name": "Charter Communications, Inc.",
-        "total_cnt": 18,
-        "win_cnt": 18,
-        "avg_pnl": 17.46,
+        "total_cnt": 19,
+        "win_cnt": 19,
+        "avg_pnl": 18.62,
         "win_rate": 100.0
       },
       {
