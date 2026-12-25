@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25 02:38:26",
+  "generated_at": "2026-12-25 15:32:59",
   "today_picks": {
     "ETF": [
       {
-        "id": 9030,
+        "id": 9050,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 1,
@@ -23,10 +23,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9031,
+        "id": 9051,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 2,
@@ -46,10 +46,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9032,
+        "id": 9052,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 3,
@@ -69,10 +69,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9033,
+        "id": 9053,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 4,
@@ -92,10 +92,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9034,
+        "id": 9054,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 5,
@@ -115,10 +115,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9035,
+        "id": 9055,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 6,
@@ -138,10 +138,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9036,
+        "id": 9056,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 7,
@@ -161,10 +161,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9037,
+        "id": 9057,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 8,
@@ -184,10 +184,10 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       },
       {
-        "id": 9039,
+        "id": 9059,
         "date": "2026-12-25",
         "category": "ETF",
         "rank": 10,
@@ -207,7 +207,7 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-25 02:37:57"
+        "created_at": "2026-12-25 15:32:47"
       }
     ],
     "OTC": [
@@ -447,7 +447,7 @@
   },
   "history": [
     {
-      "id": 9030,
+      "id": 9050,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 1,
@@ -467,11 +467,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "大聯大控股"
     },
     {
-      "id": 9031,
+      "id": 9051,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 2,
@@ -491,11 +491,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "華城電機"
     },
     {
-      "id": 9032,
+      "id": 9052,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 3,
@@ -515,11 +515,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "緯穎"
     },
     {
-      "id": 9033,
+      "id": 9053,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 4,
@@ -539,11 +539,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "世芯-KY"
     },
     {
-      "id": 9034,
+      "id": 9054,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 5,
@@ -563,11 +563,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "瑞昱"
     },
     {
-      "id": 9035,
+      "id": 9055,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 6,
@@ -587,11 +587,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "智邦"
     },
     {
-      "id": 9036,
+      "id": 9056,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 7,
@@ -611,11 +611,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "光寶科"
     },
     {
-      "id": 9037,
+      "id": 9057,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 8,
@@ -635,11 +635,11 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "鴻海精密工業"
     },
     {
-      "id": 9039,
+      "id": 9059,
       "date": "2026-12-25",
       "category": "ETF",
       "rank": 10,
@@ -659,7 +659,7 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-25 02:37:57",
+      "created_at": "2026-12-25 15:32:47",
       "sn_name": "華通電腦"
     },
     {
