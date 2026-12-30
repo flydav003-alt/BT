@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30 13:43:32",
+  "generated_at": "2026-12-30 15:57:34",
   "today_picks": {
     "ETF": [
       {
-        "id": 9130,
+        "id": 9150,
         "date": "2026-12-30",
         "category": "ETF",
         "rank": 1,
@@ -23,7 +23,7 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       },
       {
         "id": 9131,
@@ -49,6 +49,29 @@
         "created_at": "2026-12-30 13:42:59"
       },
       {
+        "id": 9151,
+        "date": "2026-12-30",
+        "category": "ETF",
+        "rank": 2,
+        "stock_id": "3661",
+        "stock_name": "世芯電子",
+        "kline_score": 56,
+        "verdict": "⚖️ 中性觀望",
+        "close_price": 3920.0,
+        "rsi": 47.357723577235774,
+        "kd_k": 25.216330027002485,
+        "vol_ratio": 0.5198690093184022,
+        "strategy_used": "balanced",
+        "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.4，偏弱，觀望\"}, {\"type\": \"bear\", \"cat\": \"MACD\", \"text\": \"MACD柱狀向下擴大，空方動能增強\"}, {\"type\": \"bull\", \"cat\": \"K線型態\", \"text\": \"「穿頭破腳」▷ 有效性中｜整理區出現，需配合均線突破確認\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4820.00（+23.0%）／支撐：3730.00（-4.8%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 414張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 657張\"}]",
+        "t3_date": null,
+        "t3_price": null,
+        "t3_pnl": null,
+        "t5_date": null,
+        "t5_price": null,
+        "t5_pnl": null,
+        "created_at": "2026-12-30 15:57:17"
+      },
+      {
         "id": 9132,
         "date": "2026-12-30",
         "category": "ETF",
@@ -72,33 +95,10 @@
         "created_at": "2026-12-30 13:42:59"
       },
       {
-        "id": 9133,
+        "id": 9153,
         "date": "2026-12-30",
         "category": "ETF",
         "rank": 4,
-        "stock_id": "3661",
-        "stock_name": "世芯電子",
-        "kline_score": 56,
-        "verdict": "⚖️ 中性觀望",
-        "close_price": 3920.0,
-        "rsi": 47.357723577235774,
-        "kd_k": 25.216330027002485,
-        "vol_ratio": 0.5198690093184022,
-        "strategy_used": "balanced",
-        "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.4，偏弱，觀望\"}, {\"type\": \"bear\", \"cat\": \"MACD\", \"text\": \"MACD柱狀向下擴大，空方動能增強\"}, {\"type\": \"bull\", \"cat\": \"K線型態\", \"text\": \"「穿頭破腳」▷ 有效性中｜整理區出現，需配合均線突破確認\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4820.00（+23.0%）／支撐：3730.00（-4.8%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 414張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 657張\"}]",
-        "t3_date": null,
-        "t3_price": null,
-        "t3_pnl": null,
-        "t5_date": null,
-        "t5_price": null,
-        "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
-      },
-      {
-        "id": 9135,
-        "date": "2026-12-30",
-        "category": "ETF",
-        "rank": 6,
         "stock_id": "3037",
         "stock_name": "欣興",
         "kline_score": 54,
@@ -115,13 +115,13 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       },
       {
-        "id": 9136,
+        "id": 9154,
         "date": "2026-12-30",
         "category": "ETF",
-        "rank": 7,
+        "rank": 5,
         "stock_id": "2308",
         "stock_name": "台達電子工業",
         "kline_score": 53,
@@ -138,13 +138,13 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       },
       {
-        "id": 9137,
+        "id": 9155,
         "date": "2026-12-30",
         "category": "ETF",
-        "rank": 8,
+        "rank": 6,
         "stock_id": "2327",
         "stock_name": "國巨",
         "kline_score": 49,
@@ -161,13 +161,13 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       },
       {
-        "id": 9138,
+        "id": 9156,
         "date": "2026-12-30",
         "category": "ETF",
-        "rank": 9,
+        "rank": 7,
         "stock_id": "2383",
         "stock_name": "台光電子材料",
         "kline_score": 48,
@@ -184,13 +184,13 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       },
       {
-        "id": 9139,
+        "id": 9157,
         "date": "2026-12-30",
         "category": "ETF",
-        "rank": 10,
+        "rank": 8,
         "stock_id": "6488",
         "stock_name": "環球晶圓",
         "kline_score": 42,
@@ -207,7 +207,7 @@
         "t5_date": null,
         "t5_price": null,
         "t5_pnl": null,
-        "created_at": "2026-12-30 13:42:59"
+        "created_at": "2026-12-30 15:57:17"
       }
     ],
     "OTC": [
@@ -447,7 +447,7 @@
   },
   "history": [
     {
-      "id": 9130,
+      "id": 9150,
       "date": "2026-12-30",
       "category": "ETF",
       "rank": 1,
@@ -467,7 +467,7 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "和碩聯合科技"
     },
     {
@@ -495,6 +495,30 @@
       "sn_name": "嘉澤端子工業"
     },
     {
+      "id": 9151,
+      "date": "2026-12-30",
+      "category": "ETF",
+      "rank": 2,
+      "stock_id": "3661",
+      "stock_name": "世芯電子",
+      "kline_score": 56,
+      "verdict": "⚖️ 中性觀望",
+      "close_price": 3920.0,
+      "rsi": 47.357723577235774,
+      "kd_k": 25.216330027002485,
+      "vol_ratio": 0.5198690093184022,
+      "strategy_used": "balanced",
+      "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.4，偏弱，觀望\"}, {\"type\": \"bear\", \"cat\": \"MACD\", \"text\": \"MACD柱狀向下擴大，空方動能增強\"}, {\"type\": \"bull\", \"cat\": \"K線型態\", \"text\": \"「穿頭破腳」▷ 有效性中｜整理區出現，需配合均線突破確認\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4820.00（+23.0%）／支撐：3730.00（-4.8%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 414張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 657張\"}]",
+      "t3_date": null,
+      "t3_price": null,
+      "t3_pnl": null,
+      "t5_date": null,
+      "t5_price": null,
+      "t5_pnl": null,
+      "created_at": "2026-12-30 15:57:17",
+      "sn_name": "世芯電子"
+    },
+    {
       "id": 9132,
       "date": "2026-12-30",
       "category": "ETF",
@@ -519,34 +543,10 @@
       "sn_name": "緯穎科技服務"
     },
     {
-      "id": 9133,
+      "id": 9153,
       "date": "2026-12-30",
       "category": "ETF",
       "rank": 4,
-      "stock_id": "3661",
-      "stock_name": "世芯電子",
-      "kline_score": 56,
-      "verdict": "⚖️ 中性觀望",
-      "close_price": 3920.0,
-      "rsi": 47.357723577235774,
-      "kd_k": 25.216330027002485,
-      "vol_ratio": 0.5198690093184022,
-      "strategy_used": "balanced",
-      "top_signals": "[{\"type\": \"neutral\", \"cat\": \"RSI\", \"text\": \"RSI=47.4，偏弱，觀望\"}, {\"type\": \"bear\", \"cat\": \"MACD\", \"text\": \"MACD柱狀向下擴大，空方動能增強\"}, {\"type\": \"bull\", \"cat\": \"K線型態\", \"text\": \"「穿頭破腳」▷ 有效性中｜整理區出現，需配合均線突破確認\"}, {\"type\": \"neutral\", \"cat\": \"支撐壓力\", \"text\": \"近20日壓力：4820.00（+23.0%）／支撐：3730.00（-4.8%）\"}, {\"type\": \"bull\", \"cat\": \"籌碼\", \"text\": \"外資近5日買超 414張\"}, {\"type\": \"bear\", \"cat\": \"籌碼\", \"text\": \"投信近5日賣超 657張\"}]",
-      "t3_date": null,
-      "t3_price": null,
-      "t3_pnl": null,
-      "t5_date": null,
-      "t5_price": null,
-      "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
-      "sn_name": "世芯電子"
-    },
-    {
-      "id": 9135,
-      "date": "2026-12-30",
-      "category": "ETF",
-      "rank": 6,
       "stock_id": "3037",
       "stock_name": "欣興",
       "kline_score": 54,
@@ -563,14 +563,14 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "欣興"
     },
     {
-      "id": 9136,
+      "id": 9154,
       "date": "2026-12-30",
       "category": "ETF",
-      "rank": 7,
+      "rank": 5,
       "stock_id": "2308",
       "stock_name": "台達電子工業",
       "kline_score": 53,
@@ -587,14 +587,14 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "台達電子工業"
     },
     {
-      "id": 9137,
+      "id": 9155,
       "date": "2026-12-30",
       "category": "ETF",
-      "rank": 8,
+      "rank": 6,
       "stock_id": "2327",
       "stock_name": "國巨",
       "kline_score": 49,
@@ -611,14 +611,14 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "國巨"
     },
     {
-      "id": 9138,
+      "id": 9156,
       "date": "2026-12-30",
       "category": "ETF",
-      "rank": 9,
+      "rank": 7,
       "stock_id": "2383",
       "stock_name": "台光電子材料",
       "kline_score": 48,
@@ -635,14 +635,14 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "台光電子材料"
     },
     {
-      "id": 9139,
+      "id": 9157,
       "date": "2026-12-30",
       "category": "ETF",
-      "rank": 10,
+      "rank": 8,
       "stock_id": "6488",
       "stock_name": "環球晶圓",
       "kline_score": 42,
@@ -659,7 +659,7 @@
       "t5_date": null,
       "t5_price": null,
       "t5_pnl": null,
-      "created_at": "2026-12-30 13:42:59",
+      "created_at": "2026-12-30 15:57:17",
       "sn_name": "環球晶圓"
     },
     {
